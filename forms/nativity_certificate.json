@@ -1,0 +1,117 @@
+{
+  "form_id": "nativity_certificate",
+  "form_name": "Nativity Certificate",
+  "description": "Certificate proving a citizen's place of birth and residence for educational and employment purposes.",
+  "issuing_authority": "Revenue Department / Village Administrative Officer",
+  "required_fields": [
+    {
+      "id": "name",
+      "label": "Full Name",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "father_name",
+      "label": "Father's Name",
+      "type": "text",
+      "required": true,
+      "source": "voice"
+    },
+    {
+      "id": "dob",
+      "label": "Date of Birth",
+      "type": "date",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "place_of_birth",
+      "label": "Place of Birth",
+      "type": "text",
+      "required": true,
+      "source": "voice"
+    },
+    {
+      "id": "gender",
+      "label": "Gender",
+      "type": "select",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "address",
+      "label": "Residential Address",
+      "type": "textarea",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "district",
+      "label": "District",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "state",
+      "label": "State",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "pin_code",
+      "label": "PIN Code",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "years_of_residence",
+      "label": "Years of Residence",
+      "type": "number",
+      "required": true,
+      "source": "voice"
+    },
+    {
+      "id": "mobile_number",
+      "label": "Mobile Number",
+      "type": "text",
+      "required": true,
+      "source": "voice"
+    },
+    {
+      "id": "aadhaar_number",
+      "label": "Aadhaar Number",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    }
+  ],
+  "voice_questions": {
+    "father_name": "Please say your father's full name.",
+    "place_of_birth": "What is your place of birth? Please say the village or city name.",
+    "years_of_residence": "How many years have you been residing at your current address?",
+    "mobile_number": "Please say your 10-digit mobile number."
+  },
+  "validation_rules": {
+    "aadhaar_number": {
+      "pattern": "^[0-9]{12}$",
+      "message": "Aadhaar must be 12 digits"
+    },
+    "mobile_number": {
+      "pattern": "^[6-9][0-9]{9}$",
+      "message": "Enter a valid 10-digit mobile number"
+    },
+    "pin_code": {
+      "pattern": "^[1-9][0-9]{5}$",
+      "message": "PIN code must be 6 digits"
+    },
+    "years_of_residence": {
+      "min": 0,
+      "max": 120,
+      "message": "Years of residence must be valid"
+    }
+  }
+}

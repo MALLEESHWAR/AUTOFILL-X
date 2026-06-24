@@ -1,0 +1,35 @@
+{
+  "form_id": "pension_application",
+  "form_name": "Old Age Pension Application",
+  "description": "Application for Old Age Pension under the National Social Assistance Programme (NSAP).",
+  "issuing_authority": "Social Welfare Department / District Collector",
+  "required_fields": [
+    {"id": "name",          "label": "Full Name",            "type": "text",     "required": true,  "source": "document"},
+    {"id": "dob",           "label": "Date of Birth",        "type": "date",     "required": true,  "source": "document"},
+    {"id": "gender",        "label": "Gender",               "type": "select",   "required": true,  "source": "document"},
+    {"id": "aadhaar_number","label": "Aadhaar Number",       "type": "text",     "required": true,  "source": "document"},
+    {"id": "address",       "label": "Residential Address",  "type": "textarea", "required": true,  "source": "document"},
+    {"id": "district",      "label": "District",             "type": "text",     "required": true,  "source": "document"},
+    {"id": "state",         "label": "State",                "type": "text",     "required": true,  "source": "document"},
+    {"id": "pin_code",      "label": "PIN Code",             "type": "text",     "required": true,  "source": "document"},
+    {"id": "mobile_number", "label": "Mobile Number",        "type": "text",     "required": true,  "source": "voice"},
+    {"id": "bank_account",  "label": "Bank Account Number",  "type": "text",     "required": true,  "source": "voice"},
+    {"id": "ifsc_code",     "label": "IFSC Code",            "type": "text",     "required": true,  "source": "voice"},
+    {"id": "bank_name",     "label": "Bank Name",            "type": "text",     "required": true,  "source": "voice"},
+    {"id": "annual_income", "label": "Annual Income (₹)",    "type": "number",   "required": true,  "source": "voice"}
+  ],
+  "voice_questions": {
+    "mobile_number":  "Please say your 10-digit mobile number.",
+    "bank_account":   "Please say your bank account number.",
+    "ifsc_code":      "Please say your bank branch IFSC code.",
+    "bank_name":      "What is the name of your bank?",
+    "annual_income":  "Please state your total annual income in rupees."
+  },
+  "validation_rules": {
+    "aadhaar_number": {"pattern": "^[0-9]{12}$",       "message": "Aadhaar must be 12 digits"},
+    "mobile_number":  {"pattern": "^[6-9][0-9]{9}$",   "message": "Enter a valid 10-digit mobile number"},
+    "pin_code":       {"pattern": "^[1-9][0-9]{5}$",   "message": "PIN code must be 6 digits"},
+    "ifsc_code":      {"pattern": "^[A-Z]{4}0[A-Z0-9]{6}$", "message": "Invalid IFSC code format"},
+    "annual_income":  {"min": 0, "max": 200000,         "message": "Annual income must be valid"}
+  }
+}

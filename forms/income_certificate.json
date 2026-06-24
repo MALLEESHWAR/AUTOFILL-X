@@ -1,0 +1,130 @@
+{
+  "form_id": "income_certificate",
+  "form_name": "Income Certificate",
+  "description": "Certificate issued by the Revenue Department certifying the annual income of a citizen.",
+  "issuing_authority": "Revenue Department / Tahsildar",
+  "required_fields": [
+    {
+      "id": "name",
+      "label": "Full Name",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "father_name",
+      "label": "Father's Name",
+      "type": "text",
+      "required": true,
+      "source": "voice"
+    },
+    {
+      "id": "mother_name",
+      "label": "Mother's Name",
+      "type": "text",
+      "required": false,
+      "source": "voice"
+    },
+    {
+      "id": "dob",
+      "label": "Date of Birth",
+      "type": "date",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "gender",
+      "label": "Gender",
+      "type": "select",
+      "required": true,
+      "source": "document",
+      "options": [
+        "Male",
+        "Female",
+        "Other"
+      ]
+    },
+    {
+      "id": "address",
+      "label": "Residential Address",
+      "type": "textarea",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "district",
+      "label": "District",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "state",
+      "label": "State",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "pin_code",
+      "label": "PIN Code",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    },
+    {
+      "id": "mobile_number",
+      "label": "Mobile Number",
+      "type": "text",
+      "required": true,
+      "source": "voice"
+    },
+    {
+      "id": "occupation",
+      "label": "Occupation",
+      "type": "text",
+      "required": true,
+      "source": "voice"
+    },
+    {
+      "id": "annual_income",
+      "label": "Annual Income (\u20b9)",
+      "type": "number",
+      "required": true,
+      "source": "voice"
+    },
+    {
+      "id": "aadhaar_number",
+      "label": "Aadhaar Number",
+      "type": "text",
+      "required": true,
+      "source": "document"
+    }
+  ],
+  "voice_questions": {
+    "father_name": "Please say your father's full name.",
+    "mother_name": "Please say your mother's full name.",
+    "mobile_number": "Please say your 10-digit mobile number.",
+    "occupation": "What is your current occupation or profession?",
+    "annual_income": "Please state your total annual income in rupees."
+  },
+  "validation_rules": {
+    "aadhaar_number": {
+      "pattern": "^[0-9]{12}$",
+      "message": "Aadhaar must be 12 digits"
+    },
+    "mobile_number": {
+      "pattern": "^[6-9][0-9]{9}$",
+      "message": "Enter a valid 10-digit mobile number"
+    },
+    "pin_code": {
+      "pattern": "^[1-9][0-9]{5}$",
+      "message": "PIN code must be 6 digits"
+    },
+    "annual_income": {
+      "min": 0,
+      "max": 10000000,
+      "message": "Annual income must be a positive number"
+    }
+  }
+}
