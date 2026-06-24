@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏛️ CitizenAI
 ### Agentic AI System for Intelligent Government Form Completion
 
@@ -214,3 +215,7 @@ CitizenAI works partially without an API key:
 ## 📄 License
 
 MIT License — CitizenAI is open source.
+=======
+# AUTOFILL-X
+AI POWERED FORM FILLING ASSISTANT
+>>>>>>> 908ecfa225aacd1c06de9f438470685ac0c06b4c
