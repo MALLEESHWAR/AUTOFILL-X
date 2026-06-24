@@ -1,6 +1,6 @@
-<<<<<<< HEAD
-# 🏛️ CitizenAI
-### Agentic AI System for Intelligent Government Form Completion
+
+# AUTOFILL-X
+### AI POWERED FORM FILLING ASSISTANT
 
 ---
 
